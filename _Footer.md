@@ -1,0 +1,1 @@
+For any kind of issue, suggestions or feedback, please write us at hello@scriptmint.com
