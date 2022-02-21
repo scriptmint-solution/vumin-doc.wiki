@@ -5,4 +5,5 @@
 * [File Structure](https://github.com/scriptmint-solution/vumin-doc/wiki/File-Structure)
 * [Customization](https://github.com/scriptmint-solution/vumin-doc/wiki/Customization)
 * [Support](https://github.com/scriptmint-solution/vumin-doc/wiki/Support)
+* [Credit](https://github.com/scriptmint-solution/vumin-doc/wiki/Credits)
 * [Change Log](https://github.com/scriptmint-solution/vumin-doc/wiki/Change-Log)
