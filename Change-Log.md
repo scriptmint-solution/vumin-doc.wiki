@@ -1,5 +1,6 @@
 Initial Release
-21 Feb 2022
+Version: 1.0.0
+Date: 21 Feb 2022
 
 - Dashboard
 - Table
