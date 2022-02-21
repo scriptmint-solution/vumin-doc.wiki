@@ -24,11 +24,11 @@ GitHub Repository: https://github.com/scriptmint-solution/vumin-doc
 - Error Pages
 - Setting Screen
 
-![light-dark-mode-min.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1644129450770/bJhmku7PI.png)
+![light-dark-mode-min.png](https://assets.scriptmint.com/vumin/light-dark-mode.png)
 
-![mobile-layout-min.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1644129459013/VxzkpjIEH.png)
+![mobile-layout-min.png](https://assets.scriptmint.com/vumin/mobile.png)
 
-![other-pages-min.png](https://cdn.hashnode.com/res/hashnode/image/upload/v1644129464520/e84RggkEY.png)
+![other-pages-min.png](https://assets.scriptmint.com/vumin/pages.png)
 
 ### Installation
 
