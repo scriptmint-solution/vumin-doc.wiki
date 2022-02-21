@@ -7,8 +7,8 @@ To design the frontend, you must have basic knowledge of CSS. Vumin uses Utility
 To build the frontend assets, you will need tools like NPM or Yarn. A basic understanding of how these tools work is required before you customise this script.
 
 Recommended Dev Environment
-OS - MacOS
-Terminal - iTerm2
-Code Editor - VS Code
-NodeJS Version >= 16.x
-NPM Version >= 7.x
+- OS: MacOS
+- Terminal: iTerm2
+- Code Editor: VS Code
+- NodeJS Version: >= 16.x
+- NPM Version: >= 7.x
