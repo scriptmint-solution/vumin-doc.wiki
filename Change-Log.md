@@ -1,4 +1,4 @@
-Initial Release
+### Initial Release
 Version: 1.0.0
 Date: 21 Feb 2022
 
