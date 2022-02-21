@@ -1,1 +1,1 @@
-Support
+Support is available via Email. You can send us an email to hello@scriptmint.com
