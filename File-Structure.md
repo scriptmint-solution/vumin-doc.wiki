@@ -1,4 +1,6 @@
-Vumin is built using Vite.js. Below is the file structure:
+Vumin is built using Vite.js frontend tooling. You can read more about Vite.js at https://vitejs.dev 
+
+Below is the file structure:
 
 ![Vumin File Structure](https://assets.scriptmint.com/vumin/file.png)
 
