@@ -2,13 +2,13 @@ Vumin is built using Vite.js frontend tooling. You can read more about Vite.js a
 
 Below is the file structure:
 
-![Vumin File Structure](https://assets.scriptmint.com/vumin/file.png?)
+![Vumin File Structure](https://assets.scriptmint.com/vumin/file.png)
 
 - dist: This folder contains distribution file. This folder might not be available and can be generated using "npm run build" command.
 - public: This folder contains assets like images, css & fonts.
 - src: This is main source folder of this template. Below are the contents of this folder:
 
-![Vumin File Structure Src](https://assets.scriptmint.com/vumin/file-src.png?)
+![Vumin File Structure Src](https://assets.scriptmint.com/vumin/file-src.png)
 
 - assets: Contains assets like images, external css & js file.
 - components: Contains reusuable Vue.js components.
