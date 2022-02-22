@@ -1,6 +1,6 @@
 Vumin is built using Vite.js. Below is the file structure:
 
-
+![File Structure](https://assets.scriptmint.com/vumin/file-list.png)
 
 - dist: This folder contains distribution file. This folder might not be available and can be generated using "npm run build" command.
 - public: This folder contains assets like images, css & fonts.
